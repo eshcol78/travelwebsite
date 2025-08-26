@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      list-style: none;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+                  url('https://i.pinimg.com/736x/0e/4b/e0/0e4be0aebaaa7039d4349c1a69e9b646.jpg') no-repeat center center/cover;
+      min-height: 100vh;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 50px;
+      border-bottom: 2px solid #fff;
+    }
+
+    .logo {
+      width: 100px;
+      height: auto;
+      border-radius:50%;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-size: 16px;
+      text-transform: capitalize;
+      transition: all 0.3s ease;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    nav ul li a:hover {
+      color: #ff5500;
+      border-bottom: 2px solid #ff5500;
+      padding-bottom: 2px;
+    }
+
+    nav button {
+      padding: 10px 25px;
+      border: none;
+      background-color: #ff5500;
+      color: #fff;
+      font-size: 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    nav button:hover {
+      transform: scale(1.1);
+    }
+
+    .content {
+      position: absolute;
+      top: 40%;
+      left: 60px;
+      max-width: 600px;
+    }
+
+    h2 {
+      font-size: 48px;
+      font-family: 'Times New Roman', serif;
+      line-height: 1.2;
+      color: aliceblue;
+    }
+
+    h2 span {
+      color: #ff5500;
+      text-shadow: 1px 1px gray;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-top: 15px;
+      color: #fff;
+    }
+
+    .content button {
+      margin-top: 40px;
+      padding: 12px 50px;
+      background-color: #85746c;
+      color: white;
+      border: none;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .content button:hover {
+      transform: scale(1.1);
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .content {
+        position: static;
+        padding: 40px 20px;
+      }
+
+      h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <nav>
+      <img src="https://i.pinimg.com/1200x/47/4c/f2/474cf29f1bd212f05497e9818108ebb1.jpg" class="logo" alt="Travel Logo">
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="https://www.makemytrip.com/tripideas/places">PLACES</a></li>
+        <li><a href="https://my.viagogo.com/ww/secure/login?ReturnUrl=https%3a%2f%2fmy.viagogo.com%2fww%2fsecure%2fmyaccount%2flistings">TICKET</a></li>
+        <li><a href="https://theworldtravelguy.com/blog/">BLOGS</a></li>
+        <li><a href="https://t.me/Nightsbird">CONTACT</a></li>
+         </ul>
+      <button>More</button>
+    </nav>
+
+    <div class="content">
+      <h2>Plan <span>Unforgettable</span><br> Holidays with Us</h2>
+      <p>Reach your destination with us. We will take care of your needs and fulfill all your desires.<br>
+        We are the best travel agency of all time and have already served over a hundred thousand customers.</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+</body>
+</html>
